@@ -1,0 +1,5 @@
+{
+  "name": "Copy of orkestra",
+  "description": "A project management web application, similar to Asana or Jira. It features a drag-and-drop Kanban board for intuitive workflow management.",
+  "requestFramePermissions": []
+}
